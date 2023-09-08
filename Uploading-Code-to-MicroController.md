@@ -19,8 +19,7 @@ The microcontroller running the SpRouter is the venerable ATMega328P, the very s
 - Download and extract the latest version of the firmware.
 - Open the firmware by double-clicking the .ino file in the firmware directory or through the "Open" dialog(s) in the IDE.
 - Test compilation of the firmware. You may need to install additional libraries.
-- Once the firmware compiles successfully, a few configurations will need to be changed to make sure everything works correctly
-
+- Once the firmware compiles successfully, navigate to "config.h" in the IDE and change "Hardware Version" to match that silkscreened on the SpRouter PCB under the OLED FPC cable.
 - Finally, configure the following settings:
 > - Tools -> Board: "Arduino UNO"
 > - Tools -> Programmer: "Arduino as ISP"
