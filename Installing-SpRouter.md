@@ -11,6 +11,7 @@ The following checklists ensure you have all of the necessary components and too
 |Load Board|1|
 |Tach Board|1|
 |1/16" Heat shrink tubing|3|
+|White wire with screw terminal|1|
 
 |Tool|Use|
 |----|---|
@@ -28,10 +29,27 @@ The following checklists ensure you have all of the necessary components and too
 |SpRouter|1|
 |Black M5 Screws|2|
 |GX12 6-pin 10ft cable|1|
-|JST Harness|1|
+|JST Harness (leave attached to router)|1|
 |Converted Makita router|1|
+|White wire with screw terminal|1|
 
 |Tool|Use|
 |----|---|
 |3mm??? Allen key| Mount SpRouter to gantry|
-|#2?? Phillips head screw driver| Open/close SpRouter front 
+|#2??? Phillips head screw driver| Open/close SpRouter front 
+
+***
+# Initial Install Steps - Both kits
+1. Power off Masso controller and unplug power supply box from mains supply. Press the power button on the power supply box to discharge internal power supply. 
+
+2. Open the Masso controller by removing the four M5??? Allen screws on the front panel using a 3mm??? Allen key. Set screws aside and swing open controller. In the harness below the G3 controller, there is an unconnected white wire secured by a zip-tie. Free the wire and connect it to the included white wire using the single screw terminal. The other end of the wire should be routed to the top right corner of the G3 controller. There is an unpopulated connector labelled "+24V"???. With a small flat head screw driver, loosen the screw terminal. Then insert free end of the white wire and tighten the screw terminal. Inspect the wire up close to ensure all strands are inside terminal, then give wire a gentle tug to confirm a good connection. The Masso controller can now be closed and the M5??? screws reinstalled and tightened.
+
+***
+# Mounting SpRouter - Both Kits
+1. Install converted router in the gantry clamp with the power cord facing to the left (while looking at the machine head on). Position as desired and tighten the two Allen screws, securing the router to the gantry.
+
+2. Open the SpRouter front panel by removing the small Phillips head screw. Position the SpRouter on the gantry clamp in front of the router, where the four threaded mounting holes are. Make sure the hinge of the SpRouter unit faces to the left. Install the two black M5 screws and tighten with the 3mm??? Allen key. Snug is tight enough, over-tightening can crack the plastic housing.
+
+3. With the SpRouter front panel still open, install the JST harness to the top two connectors on the PCB. Close the front panel and secure with screw. Again snug is enough, over-tightening can strip the plastic.
+
+4. Connect the GX12 6-pin cable to the top left connector on the SpRouter. Route cable through cable chain to the Masso controller. Connect to mating GX12 connector on the bottom of the controller. 
