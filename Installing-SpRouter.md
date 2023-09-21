@@ -1,7 +1,7 @@
-## Unpacking SpRouter
+# Unpacking SpRouter
 The following checklists ensure you have all of the necessary components and tools to complete the install of your new SpRouter system!
 ***
-# "DIY" kit
+## "DIY" kit
 |Component|Qty|
 |----|---|
 |SpRouter|1|
@@ -22,7 +22,7 @@ The following checklists ensure you have all of the necessary components and too
 |Wire cutters and strippers| Cut/strip Makita potentiometer wires|
 
 
-# "Plug and Play" kit
+## "Plug and Play" kit
 |Component|Qty|
 |----|---|
 |SpRouter|1|
