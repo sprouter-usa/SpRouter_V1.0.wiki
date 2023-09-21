@@ -48,12 +48,22 @@ The following checklists ensure you have all of the necessary components and too
 # Converting Router - "DIY" Kit Only! "P&P" Kits, skip to next section below.
 The process to convert a router is straight forward but requires a few more tools and patience. Let's get started!
 
-1. Open the router using a long #1??? Phillips head screw driver.
-<p align="left">
-    <img src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/56d06be3-7122-4a41-9bbc-16e327b2fb17"/>
+1. Make sure router is unplugged from mains. Open the router using a long #1??? Phillips head screw driver.
+<p align="center" width="100%">
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/56d06be3-7122-4a41-9bbc-16e327b2fb17"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/f9efc625-8444-4ac9-b62d-a99d8392e004"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/ef826f9f-1c85-49e6-9bc8-4d549ea8ade4"/>
 </p>
 
-2. 
+***
+2. Remove terminal block for AC power.
+<p align="center" width="100%">
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6ad0d938-c314-44d8-8ed3-e5a749aad19f"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6cd96fc1-bf98-4e20-94cb-144bd1e50df6"/>
+</p>
+
+***
+3. Bring in the Load Board and make sure the screw terminals are fully open. Then position it so the terminal next to the word "Mains" is facing the black and white wires coming from the power cord; toward the rear of the router.
 
 ***
 # Mounting SpRouter - Both Kits
