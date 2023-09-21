@@ -48,6 +48,12 @@ The following checklists ensure you have all of the necessary components and too
 # Converting Router - "DIY" Kit Only! "P&P" Kits, skip to next section below.
 The process to convert a router is straight forward but requires a few more tools and patience. Let's get started!
 
+1. Open the router using a long #1??? Phillips head screw driver.
+<p align="left">
+    <img src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/56d06be3-7122-4a41-9bbc-16e327b2fb17"/>
+</p>
+
+2. 
 
 ***
 # Mounting SpRouter - Both Kits
