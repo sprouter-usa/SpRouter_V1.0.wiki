@@ -23,7 +23,7 @@ The following checklists ensure you have all of the necessary components and too
 |Wire cutters and strippers| Cut/strip Makita potentiometer wires|
 
 
-## "Plug and Play" kit
+## "Plug and Play" (P&P) kit
 |Component|Qty|
 |----|---|
 |SpRouter|1|
@@ -43,6 +43,11 @@ The following checklists ensure you have all of the necessary components and too
 1. Power off Masso controller and unplug power supply box from mains supply. Press the power button on the power supply box to discharge internal power supply. 
 
 2. Open the Masso controller by removing the four M5??? Allen screws on the front panel using a 3mm??? Allen key. Set screws aside and swing open controller. In the harness below the G3 controller, there is an unconnected white wire secured by a zip-tie. Free the wire and connect it to the included white wire using the single screw terminal. The other end of the wire should be routed to the top right corner of the G3 controller. There is an unpopulated connector labelled "+24V"???. With a small flat head screw driver, loosen the screw terminal. Then insert free end of the white wire and tighten the screw terminal. Inspect the wire up close to ensure all strands are inside terminal, then give wire a gentle tug to confirm a good connection. The Masso controller can now be closed and the M5??? screws reinstalled and tightened.
+
+*** 
+# Converting Router - "DIY" Kit Only! "P&P" Kits, skip to next section below.
+The process to convert a router is straight forward but requires a few more tools and patience. Let's get started!
+
 
 ***
 # Mounting SpRouter - Both Kits
