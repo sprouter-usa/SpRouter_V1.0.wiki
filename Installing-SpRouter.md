@@ -90,7 +90,20 @@ The process to convert a router is straight forward but requires a few more tool
 </p>
 
 ***
-5. Bring in the "Tach Board" assembly and install it where the speed adjusting potentiometer used to be. The long-legged three terminal component is supposed to be bent as it is and the head goes in the small pocket in the router housing. It should naturally drop into place as the "tach board" assembly is lowered into position.
+5. Bring in the "Tach Board" assembly and install it where the speed adjusting potentiometer used to be. The long-legged three terminal component is supposed to be bent as it is and the head goes in the small pocket in the router housing. It should naturally drop into place as the "tach board" assembly is lowered into position. Once in position, bring in the connectors from the Load board and the router Brain box and install onto the Tach board. See picture(s) below for positioning. As with the Load board wiring, make sure to tuck the wiring into the channels so it won't be pinched by the router lid. Finally, bring in the included long wiring harness and make the final connections to the Tach board. 
+
+<p align="center" width="100%">
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6ad0d938-c314-44d8-8ed3-e5a749aad19f"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6cd96fc1-bf98-4e20-94cb-144bd1e50df6"/>
+</p>
+
+***
+6. Congratulations! You have completed the conversion of your router! The last step is to close things up. Again, check the wires to make sure they are clear of any pinch points; the best thing to do is make sure they follow the path(s) of the original wiring inside the router. Bring in the router lid and fish the long wires through the hole where the original red potentiometer used to go, then press it into place. We have found getting the front started first and then leaning the lid back and pressing down works best. Take your time here and once the lid is full seated, flip the router over and reinstall the 4 Phillip head screws. If you find the screws are fighting you or squeaking a lot while tightening, try backing out the screw and trying it in a different hole. The screws are aggressive and tend to cross thread/cut new threads in the plastic.
+
+<p align="center" width="100%">
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6ad0d938-c314-44d8-8ed3-e5a749aad19f"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6cd96fc1-bf98-4e20-94cb-144bd1e50df6"/>
+</p>
 
 ***
 # Mounting SpRouter - Both Kits
