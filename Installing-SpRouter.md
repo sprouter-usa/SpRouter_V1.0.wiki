@@ -21,6 +21,7 @@ The following checklists ensure you have all of the necessary components and too
 |Small flat head screw driver|Load board screw terminals|
 |Soldering iron|Solder potentiometer wires|
 |Wire cutters and strippers| Cut/strip Makita potentiometer wires|
+|High temperature hot glue| Mechanically secure the Hall effect sensor|
 
 
 ## "Plug and Play" (P&P) kit
@@ -90,7 +91,7 @@ The process to convert a router is straight forward but requires a few more tool
 </p>
 
 ***
-5. Bring in the "Tach Board" assembly and install it where the speed adjusting potentiometer used to be. The long-legged three terminal component is supposed to be bent as it is and the head goes in the small pocket in the router housing. It should naturally drop into place as the "tach board" assembly is lowered into position. Once in position, bring in the connectors from the Load board and the router Brain box and install onto the Tach board. See picture(s) below for positioning. As with the Load board wiring, make sure to tuck the wiring into the channels so it won't be pinched by the router lid. Finally, bring in the included long wiring harness and make the final connections to the Tach board. 
+5. Bring in the "Tach Board" assembly and install it where the speed adjusting potentiometer used to be. The long-legged three terminal component (Hall effect sensor) is supposed to be bent as it is and the head goes in the small pocket in the router housing. It should naturally drop into place as the "tach board" assembly is lowered into position. Once in position, use the high temperature hot glue gun to apply glue in the pocket and secure the Hall effect sensor. Position the sensor as close to the router housing as possible, but without touching it. This will allow the glue to provide a level of vibration isolation/dampening as well as mechanical mounting. Once the glue has cooled, bring in the connectors from the Load board and the router Brain box and install onto the Tach board. See picture(s) below for positioning. As with the Load board wiring, make sure to tuck the wiring into the channels so it won't be pinched by the router lid. Finally, bring in the included long wiring harness and make the final connections to the Tach board. 
 
 <p align="center" width="100%">
     <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6ad0d938-c314-44d8-8ed3-e5a749aad19f"/>
