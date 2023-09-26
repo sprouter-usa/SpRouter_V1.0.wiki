@@ -63,7 +63,34 @@ The process to convert a router is straight forward but requires a few more tool
 </p>
 
 ***
-3. Bring in the Load Board and make sure the screw terminals are fully open. Then position it so the terminal next to the word "Mains" is facing the black and white wires coming from the power cord; toward the rear of the router.
+3. Bring in the Load Board and make sure the screw terminals are fully open. Then position it so the terminal next to the word "Mains" is facing the black and white wires coming from the power cord; toward the rear of the router. Gather and twist the strands of each wire, insert into the screw terminal and tighten screw, one at a time. We recommend starting with the black/white mains pair. Once all wires and the load board are secured, make sure the wires are tucked away so they won't be pinched by the lid when it is reinstalled later.
+
+|Wire Pair|Terminals (respectively)|
+|----|--------|
+|Black/White|Mains L/Mains N|
+|Black/Red|Router L/Router N|
+
+<p align="center" width="100%">
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6ad0d938-c314-44d8-8ed3-e5a749aad19f"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6cd96fc1-bf98-4e20-94cb-144bd1e50df6"/>
+</p>
+
+***
+4. This next step requires the soldering iron. Measure the red, white, and black wires attached to the red speed adjusting potentiometer starting at the black "brain box" inside the router and make a mark at 1.250". Cut the three wires and strip about 1/16" of the insulation from each wire. Then, tin each wire. **Important** Slide the included heat-shrink tubing onto the wires and tuck them as far away from the solder joints. Bring in the included three wire harness with three tinned ends and solder them according to the chart below. Finally, slide the heat-shrink tubing over the solder joint and apply heat.
+
+|"Brain Box" wire|Three wire Harness|
+|----|--------|
+|Red|Red|
+|White|Yellow|
+|Black|Black|
+
+<p align="center" width="100%">
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6ad0d938-c314-44d8-8ed3-e5a749aad19f"/>
+    <img width="30%" src="https://github.com/sprouter-usa/SpRouter_V1.0/assets/144474513/6cd96fc1-bf98-4e20-94cb-144bd1e50df6"/>
+</p>
+
+***
+5. Bring in the "Tach Board" assembly and install it where the speed adjusting potentiometer used to be. The long-legged three terminal component is supposed to be bent as it is and the head goes in the small pocket in the router housing. It should naturally drop into place as the "tach board" assembly is lowered into position.
 
 ***
 # Mounting SpRouter - Both Kits
