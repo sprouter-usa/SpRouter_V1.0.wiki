@@ -43,7 +43,7 @@ The following checklists ensure you have all of the necessary components and too
 # Initial Install Steps - Both kits
 1. Power off Masso controller and unplug power supply box from mains supply. Press the power button on the power supply box to discharge internal power supply. 
 
-2. Open the Masso controller by removing the four M5??? Allen screws on the front panel using a 3mm??? Allen key. Set screws aside and swing open controller. In the harness below the G3 controller, there is an unconnected white wire secured by a zip-tie. Free the wire and connect it to the included white wire using the single screw terminal. The other end of the wire should be routed to the top right corner of the G3 controller. There is an unpopulated connector labelled "+24V"???. With a small flat head screw driver, loosen the screw terminal. Then insert free end of the white wire and tighten the screw terminal. Inspect the wire up close to ensure all strands are inside terminal, then give wire a gentle tug to confirm a good connection. The Masso controller can now be closed and the M5??? screws reinstalled and tightened.
+2. Open the Masso controller by removing the four M5??? Allen screws on the front panel using a 3mm??? Allen key. Set screws aside and swing open controller. In the harness below the G3 controller, there is an unconnected white wire secured by a zip-tie. Free the wire and connect it to the included white wire using the single screw terminal. The other end of the wire should be routed to the top right corner of the G3 controller. There is an unpopulated connector labelled "+24V"???. With a small flat head screw driver, loosen the screw terminal. Then insert free end of the white wire and tighten the screw terminal. Give wire a gentle tug to confirm a good connection. The Masso controller can now be closed and the M5??? screws reinstalled and tightened.
 
 *** 
 # Converting Router - "DIY" Kit Only! "P&P" Kits, skip to next section below.
@@ -118,7 +118,14 @@ The process to convert a router is straight forward but requires a few more tool
 
 ***
 # System Test
-All of the necessary connections have been made and a basic operational test can now be performed to verify the SpRouter install. After this test, we will configure the Masso controller to work with the SpRouter and then perform a final functionality test. After which installation will be complete!
+All of the necessary connections have been made and a basic operational test can now be performed to verify the SpRouter install. After this test, we will configure the Masso controller to work with the SpRouter and then perform a final functionality test. After which installation will be complete! On the SpRouter front panel, there is a knob, a switch, a recessed button, and the OLED display.
+
+|Front Panel Feature|Function|
+|-------------------|--------|
+|Knob|"Local" speed control of router (emulates the original red dial for speed control)| 
+|Switch|Control mode selection: Up = Remote, Down = Local|
+|Recessed button|SpRouter controller reset|
+|OLED Display|Displays: Splash screen, Real-time RPM, Relative cutter load|
 
 ***
 # Configuring Masso controller
