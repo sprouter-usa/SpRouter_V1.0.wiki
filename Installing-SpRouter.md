@@ -118,7 +118,7 @@ The process to convert a router is straight forward but requires a few more tool
 
 ***
 # System Test
-All of the necessary connections have been made and a basic operational test can now be performed to verify the SpRouter install. After this test, we will configure the Masso controller to work with the SpRouter and then perform a final functionality test. After which installation will be complete! On the SpRouter front panel, there is a knob, a switch, a recessed button, and the OLED display.
+All of the necessary connections have been made and a basic operational test can now be performed to verify the SpRouter install. After this test, we will configure the Masso controller to work with the SpRouter and then perform a final functionality test; after which installation will be complete! The following table will familiarize you with the front panel controls/features of the SpRouter.
 
 |Front Panel Feature|Function|
 |-------------------|--------|
@@ -126,6 +126,8 @@ All of the necessary connections have been made and a basic operational test can
 |Switch|Control mode selection: Up = Remote, Down = Local|
 |Recessed button|SpRouter controller reset|
 |OLED Display|Displays: Splash screen, Real-time RPM, Relative cutter load|
+
+Make sure the Control Mode switch is in the down position and the knob is fully counter-clockwise. This sets the SpRouter to Local control and the requested RPM at a minimum. Now, plug the router back into the Masso power supply box and power on the Masso controller. The boot-up splash screen should appear on the OLED screen of the SpRouter which will display the hardware and firmware versions of your SpRouter for about four seconds. After which, the main (and only) operational screen will appear with 0 RPM and the relative Load bar at a minimum. Next, make sure the router is secure in the gantry clamp and the collet is tight (preferably with no cutter for this test). Then, after cycling the emergency stop button on the Masso like normal, navigate to the F2??? screen and press the "Spindle CW" button. The router should spin to life as usual, but unlike before you now know what RPM it is spinning at! (if you do not see the RPM value updating, see the section on Troubleshooting). Now that it is spinning, rotate the knob on the SpRouter front panel and the router should speed up and the RPM on the display increase accordingly. If all is well, it is now time to configure the Masso.
 
 ***
 # Configuring Masso controller
