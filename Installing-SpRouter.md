@@ -115,3 +115,21 @@ The process to convert a router is straight forward but requires a few more tool
 3. With the SpRouter front panel still open, install the JST harness to the top two connectors on the PCB. Close the front panel and secure with screw. Again snug is enough, over-tightening can strip the plastic.
 
 4. Connect the GX12 6-pin cable to the top left connector on the SpRouter. Route cable through cable chain to the Masso controller. Connect to mating GX12 connector on the bottom of the controller. 
+
+***
+# System Test
+All of the necessary connections have been made and a basic operational test can now be performed to verify the SpRouter install. After this test, we will configure the Masso controller to work with the SpRouter and then perform a final functionality test. After which installation will be complete!
+
+***
+# Configuring Masso controller
+The Masso controller needs to be configured in the same way as if you just installed a real spindle. With the Masso powered on navigate to the spindle settings:
+
+F1 -> Enter password to unlock settings -> Spindle Settings
+
+Select the entry box for "RPM at 10V" and enter 30000, since the max speed of the Makita router is 30K RPM. This maps the 0-10V analog spindle speed control voltage outputted from the Masso to 0-30K RPM. Now, here is a small operational issue: The Masso will now allow you to request any speed between 0 and 30K RPM and will output the proportional voltage to the SpRouter, however the Makita router only supports rotation speeds between 10K-30K RPM. If you request a speed below 10K RPM, the SpRouter will treat it as if you requested 10K RPM; the minimum the Makita router supports.
+
+***
+# Final system test
+
+
+
